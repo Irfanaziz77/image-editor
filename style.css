@@ -142,3 +142,35 @@ main section .bottom .placeholder p{
     flex-wrap: wrap;
     gap: var(--gutter-md);
   }
+
+  /* Responsive design for mobile and small screens */
+  @media (max-width: 768px) {
+    main section {
+      flex-direction: column;
+      padding: var(--padding-lg);
+    }
+
+    main section .left {
+      width: 100%;
+    }
+
+    main section .right {
+      width: 100%;
+      order: -1; /* Move right section above left on mobile */
+    }
+
+    canvas {
+      margin-left: 0;
+      max-width: 100%;
+      height: auto;
+    }
+
+    main section .top {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    main section .bottom {
+      padding: var(--padding-lg);
+    }
+  }
